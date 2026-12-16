@@ -14,3 +14,4 @@ with open("little_endian.bin", "rb") as file:
 
 with open("big_endian.bin", "rb") as file:
     print("Big Endian:", file.read())
+    
