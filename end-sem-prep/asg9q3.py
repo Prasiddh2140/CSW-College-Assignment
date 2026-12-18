@@ -14,7 +14,6 @@ log2_vals = np.log2(arr)
 
 # 4. Exponential (e^x) of each element
 exp_vals = np.exp(arr)
-
 # Display all results in a clean table (without f-strings)
 print("Value\tln(x)\t\tlog10(x)\tlog2(x)\t\texp(x)")
 print("-------------------------------------------------------------------------")
