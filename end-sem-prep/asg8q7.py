@@ -33,7 +33,6 @@ def analyze_data(arr):
         "Within 3 Std Dev": int(within_3_std)
     }
     return stats
-
 # e. Call the functions and display the dictionary outside the analysis function
 data = generate_data(1000)
 results = analyze_data(data)
